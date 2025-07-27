@@ -3,6 +3,7 @@ const isProduction = process.env.NODE_ENV === "production";
 export default defineNuxtConfig({
   compatibilityDate: "2025-05-15",
   devtools: { enabled: true },
+  components: true,
   // ssr: false,
 
   app: {
