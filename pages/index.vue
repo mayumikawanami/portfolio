@@ -610,7 +610,7 @@
                   </div>
 
                   <div class="flex justify-between items-center">
-                    <span class="text-gray-700">MySQL / DynamoDB</span>
+                    <span class="text-gray-700">MySQL</span>
                     <div class="flex space-x-1">
                       <div
                         class="w-4 h-4 rounded-sm"
@@ -724,6 +724,7 @@
         <h2 class="text-4xl font-bold text-gray-900 mb-4 text-center">
           Contact
         </h2>
+        <div class="w-24 h-1 bg-gray-900 mx-auto"></div>
         <div class="my-10 text-center text-gray-700 leading-relaxed space-y-2">
           <p>どんな些細なことでも構いません。ご縁がありましたら嬉しいです。</p>
           <p>お気軽にご連絡ください。</p>
@@ -775,6 +776,8 @@ import { ref, computed } from "vue";
 
 const config = useRuntimeConfig();
 const baseURL = config.public.app.baseURL;
+// console.log("baseURL:", baseURL);
+
 const works = [
   {
     type: "個人開発",
@@ -900,7 +903,8 @@ const navOpen = ref(false);
 const openModal = (i) => {
   modalIndex.value = i;
   modalOpen.value = true;
-  mainImage.value = works[i].images[0];
+  mainImage.value = getImagePath(works[i].images[0]);
+  // console.log("画像パス:", mainImage.value);
 };
 const closeModal = () => {
   modalOpen.value = false;

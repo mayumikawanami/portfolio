@@ -14,6 +14,11 @@ export default defineNuxtConfig({
           rel: "stylesheet",
           href: "https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&family=M+PLUS+1p&display=swap",
         },
+        {
+          rel: "icon",
+          type: "image/x-icon",
+          href: "/portfolio/favicon.ico",
+        },
       ],
     },
   },
