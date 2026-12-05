@@ -1,1 +1,0 @@
-import{_ as e,c as o,o as n,b as c,S as s}from"./B5sWZVx6.js";const _={},a={class:"font-sans font-light"};function r(f,d){const t=s;return n(),o("div",a,[c(t)])}const i=e(_,[["render",r]]);export{i as default};
