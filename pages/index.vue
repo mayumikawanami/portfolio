@@ -429,11 +429,15 @@
                 class="flex flex-wrap justify-between items-center gap-x-3 gap-y-1"
               >
                 <span class="text-gray-700">{{ skill.name }}</span>
-                <span
-                  :class="['ml-auto', skillBadgeClass(skill.level)]"
-                  :style="skillLevels[skill.level].style"
-                  >{{ skillLevels[skill.level].label }}</span
-                >
+                <span class="ml-auto flex flex-wrap justify-end gap-1 md:gap-2">
+                  <span
+                    v-for="level in [].concat(skill.level)"
+                    :key="level"
+                    :class="skillBadgeClass(level)"
+                    :style="skillLevels[level].style"
+                    >{{ skillLevels[level].label }}</span
+                  >
+                </span>
               </li>
             </ul>
           </div>
@@ -701,6 +705,7 @@ const skillLevels = {
 };
 
 // スキル一覧。level には skillLevels のキー（work / personal / learning）を指定する
+// 複数のチップを表示する場合は配列で指定する（例: ["work", "learning"]）
 const skillCategories = [
   {
     title: "フロントエンド",
@@ -712,7 +717,7 @@ const skillCategories = [
       { name: "Vue.js", level: "work" },
       { name: "Nuxt.js", level: "work" },
       { name: "Vuetify", level: "work" },
-      { name: "React", level: "work" },
+      { name: "React", level: ["work", "learning"] },
     ],
   },
   {
