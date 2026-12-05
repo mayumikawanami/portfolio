@@ -343,7 +343,9 @@
                   GitHub
                 </a>
               </div>
-              <h5 class="font-semibold mb-2 mt-6">使用技術など</h5>
+              <h5 class="font-semibold mb-2 mt-6">
+                {{ modalWork.techsLabel || "使用技術など" }}
+              </h5>
               <div class="flex flex-wrap gap-2 mb-2">
                 <span
                   v-for="tech in modalWork.techs
@@ -354,6 +356,19 @@
                   >{{ tech }}</span
                 >
               </div>
+              <template v-if="modalWork.projectTechs">
+                <h5 class="font-semibold mb-2 mt-6">プロジェクトの使用技術</h5>
+                <div class="flex flex-wrap gap-2 mb-2">
+                  <span
+                    v-for="tech in modalWork.projectTechs
+                      .split(',')
+                      .map((t) => t.trim())"
+                    :key="tech"
+                    :class="tagClass(tech)"
+                    >{{ tech }}</span
+                  >
+                </div>
+              </template>
             </div>
 
             <div class="md:w-3/5">
@@ -883,6 +898,33 @@ const works = [
     ],
     techs:
       "PHP, Laravel, Vue.js, Nuxt.js, TypeScript, Vuetify, Docker, Git, Bitbucket",
+    demo: "",
+    github: "",
+    images: ["/images/team.png"],
+  },
+  {
+    type: "チーム開発",
+    title: "AIサービス・Webアプリケーションの開発・QA",
+    mainImg: ["/images/team.png"],
+    detail:
+      "生成AIを活用した複数のWebアプリケーションおよびスマートフォンアプリの開発プロジェクトに参加し、既存機能の改修、仕様調査、不具合修正、QA業務などを担当しています。\n\n" +
+      "主にAI帳票自動入力サービス、LLMによる商標調査を組み込んだオンライン商標登録サービス、スマートフォンアプリなどのプロジェクトに携わっています。\n\n" +
+      "既存システムの仕様調査やコード分析、不具合の原因調査・修正、帳票へのデータ自動入力機能の調査・動作検証、顧客からの問い合わせに関する仕様調査・回答案の作成などを行っています。\n\n" +
+      "また、仕様やユースケースに沿った動作検証、テストデータを用いた機能検証、不具合の再現確認・報告、修正後の再検証を行い、Claude CodeやCodexなどのAI開発支援ツールも活用しながら、サービスの品質向上に取り組んでいます。",
+    tags: [
+      "Git",
+      "GitHub",
+      "Claude Code",
+      "Codex",
+      "iOS",
+      "TestFlight",
+      "QA",
+      "手動テスト",
+    ],
+    techsLabel: "使用技術・ツールなど",
+    techs: "Git, GitHub, Claude Code, Codex, iOS, TestFlight, QA, 手動テスト",
+    projectTechs:
+      "React, Next.js, TypeScript, Supabase, Prisma, Stripe, Resend, LLM（Claude、OpenAI）",
     demo: "",
     github: "",
     images: ["/images/team.png"],
