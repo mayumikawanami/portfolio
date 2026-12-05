@@ -51,4 +51,7 @@ export default defineNuxtConfig({
   experimental: {
     payloadExtraction: false,
   },
+  devServer: {
+    port: 3001,
+  },
 });
