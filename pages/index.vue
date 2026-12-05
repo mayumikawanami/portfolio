@@ -181,17 +181,22 @@
               <p
                 class="text-gray-600 leading-relaxed mb-5 text-base md:text-lg lg:text-xl"
               >
-                異業種で約20年の社会人経験を経て、「ものづくり」への興味からWebアプリ開発を学び始め、現在は2年目になります。
+                異業種で約20年の社会人経験を経てWebアプリケーション開発を学び、2024年10月よりフリーランスWebエンジニアとして活動しております。
               </p>
               <p
                 class="text-gray-600 leading-relaxed mb-5 text-base md:text-lg lg:text-xl"
               >
-                個人開発ではLaravelやNuxt.jsを中心に予約アプリや診断ツールを制作し、チーム開発ではInstagram連携ツール等のUIや機能の改修を担当しました。
+                Laravel、Vue.js（Nuxt.js）、TypeScriptを中心に、Webシステムの機能追加・改修、API開発、不具合調査など、フロントエンド・バックエンドの両面でチーム開発を経験してきました。
               </p>
               <p
                 class="text-gray-600 leading-relaxed mb-5 text-base md:text-lg lg:text-xl"
               >
-                技術だけでなく、丁寧なやり取りや責任感を大切にしながら、信頼される開発者を目指しています。
+                現在は、Claude CodeやCodexなどのAIツールを活用した開発や、AIサービス・WebアプリケーションのQA業務にも携わっております。
+              </p>
+              <p
+                class="text-gray-600 leading-relaxed mb-5 text-base md:text-lg lg:text-xl"
+              >
+                前職での品質管理経験を活かし、正確性や品質を意識した業務遂行と、丁寧なコミュニケーションを大切にしています。
               </p>
             </div>
           </div>
