@@ -273,12 +273,12 @@
         class="fixed inset-0 bg-black/50 flex items-center justify-center z-50"
       >
         <div
-          class="bg-white rounded-2xl shadow-2xl max-w-5xl w-full mx-4 p-8 relative animate-fadeIn"
+          class="bg-white rounded-2xl shadow-2xl max-w-5xl w-full mx-4 relative animate-fadeIn max-h-[85vh] flex flex-col overflow-hidden"
           style="top: 5%"
         >
           <button
             @click="closeModal"
-            class="absolute top-4 right-4 w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center shadow transition"
+            class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center shadow transition"
           >
             <svg
               class="w-6 h-6 text-gray-600"
@@ -294,6 +294,7 @@
               />
             </svg>
           </button>
+          <div class="overflow-y-auto p-8">
           <div class="md:flex gap-8">
             <div class="md:w-2/5 mb-8 md:mb-0">
               <h4 class="text-2xl font-bold mb-4 text-center">
@@ -369,6 +370,7 @@
                 <img :src="mainImage" class="w-full object-cover" />
               </div>
             </div>
+          </div>
           </div>
         </div>
       </div>
