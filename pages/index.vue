@@ -489,7 +489,7 @@
 
     <!-- Footer -->
     <footer class="bg-gray-900 text-white text-center py-8">
-      <p class="text-gray-400">&copy; 2025 Mayumi Kawanami</p>
+      <p class="text-gray-400">&copy; 2026 Mayumi Kawanami</p>
     </footer>
   </div>
 </template>
