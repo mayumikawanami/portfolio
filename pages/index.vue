@@ -400,342 +400,43 @@
         <p
           class="text-gray-600 mb-8 md:mb-10 mx-2 md:mx-14 text-base md:text-xl font-light leading-loose"
         >
-          各スキルは、個人開発や小規模プロジェクトでの活用経験があります。
-          基本的な実装や修正対応が可能で、今後は実務経験を通じて応用力をさらに高めていきたいと考えています。
+          Webアプリケーションの個人開発およびチーム開発を通じて、以下の技術を使用してきました。各スキルは、実務・個人開発・学習における経験に基づいて分類しています。既存システムの機能追加・改修、API開発、不具合調査、動作検証などの経験があり、AI開発支援ツールも活用しながら業務に取り組んでいます。
         </p>
-        <div class="grid grid-cols-1 gap-10 md:gap-16 items-center">
-          <div>
-            <div class="space-y-6 md:space-y-8">
-              <div
-                class="border-3 border-gray-300 rounded-lg px-4 md:px-15 py-6 shadow-sm bg-white"
-              >
-                <h3 class="text-lg md:text-xl text-gray-800 mb-2 text-center">
-                  フロントエンド
-                </h3>
-                <div class="space-y-3 md:space-y-4">
-                  <!-- HTML / CSS -->
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">HTML / CSS</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">Tailwind CSS</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">JavaScript</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">TypeScript</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">Vue.js</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">Nuxt.js</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div
-                class="border-3 border-gray-300 rounded-lg px-4 md:px-15 py-6 shadow-sm bg-white"
-              >
-                <h3 class="text-xl text-gray-800 mb-2 text-center">
-                  バックエンド
-                </h3>
-                <div class="space-y-4">
-                  <!-- PHP -->
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">PHP</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">Laravel</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">Firebase</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">Google Apps Script (GAS)</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div
-                class="border-3 border-gray-300 rounded-lg px-4 md:px-15 py-6 shadow-sm bg-white"
-              >
-                <h3 class="text-xl text-gray-800 mb-2 text-center">
-                  インフラ・データベース
-                </h3>
-                <div class="space-y-4">
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">Docker</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">AWS（EC2/S3/RDSなど）</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center">
-                    <span class="text-gray-700">MySQL</span>
-                    <div class="flex space-x-1">
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div
-                        class="w-4 h-4 rounded-sm"
-                        style="background-color: rgb(121, 198, 182)"
-                      ></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                      <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div
-                class="border-3 border-gray-300 rounded-lg px-4 md:px-15 py-6 shadow-sm bg-white"
-              >
-                <h3 class="text-xl text-gray-800 mb-2 text-center">
-                  開発ツール
-                </h3>
-                <div class="flex justify-between items-center">
-                  <span class="text-gray-700">Git / GitHub</span>
-                  <div class="flex space-x-1">
-                    <div
-                      class="w-4 h-4 rounded-sm"
-                      style="background-color: rgb(121, 198, 182)"
-                    ></div>
-                    <div
-                      class="w-4 h-4 rounded-sm"
-                      style="background-color: rgb(121, 198, 182)"
-                    ></div>
-                    <div
-                      class="w-4 h-4 rounded-sm"
-                      style="background-color: rgb(121, 198, 182)"
-                    ></div>
-                    <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                    <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div
+          class="flex flex-wrap justify-center gap-2 md:gap-3 mb-8 md:mb-10"
+        >
+          <span
+            v-for="(level, key) in skillLevels"
+            :key="key"
+            :class="skillBadgeClass(key)"
+            :style="level.style"
+            >{{ level.label }}</span
+          >
         </div>
-        <div class="my-10">
-          <ul class="space-y-3 text-gray-700 font-light">
-            <li class="flex items-start space-x-3">
-              <div class="flex space-x-1 mt-1">
-                <div
-                  class="w-4 h-4 rounded-sm"
-                  style="background-color: rgb(121, 198, 182)"
-                ></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-              </div>
-              <p>
-                基本的な使用方法を理解しており、簡単なコードの実装や修正ができる。
-              </p>
-            </li>
-            <li class="flex items-start space-x-3">
-              <div class="flex space-x-1 mt-1">
-                <div
-                  class="w-4 h-4 rounded-sm"
-                  style="background-color: rgb(121, 198, 182)"
-                ></div>
-                <div
-                  class="w-4 h-4 rounded-sm"
-                  style="background-color: rgb(121, 198, 182)"
-                ></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-              </div>
-              <p>
-                実務や個人開発で複数回使用経験があり、実装対応は可能だが、さらなる習熟を進めている。
-              </p>
-            </li>
-            <li class="flex items-start space-x-3">
-              <div class="flex space-x-1 mt-1">
-                <div
-                  class="w-4 h-4 rounded-sm"
-                  style="background-color: rgb(121, 198, 182)"
-                ></div>
-                <div
-                  class="w-4 h-4 rounded-sm"
-                  style="background-color: rgb(121, 198, 182)"
-                ></div>
-                <div
-                  class="w-4 h-4 rounded-sm"
-                  style="background-color: rgb(121, 198, 182)"
-                ></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-                <div class="w-4 h-4 bg-gray-200 rounded-sm"></div>
-              </div>
-              <p>
-                実務レベルで自由に使いこなせ、要件に応じて設計・最適化ができる。
-              </p>
-            </li>
-          </ul>
+        <div class="space-y-6 md:space-y-8">
+          <div
+            v-for="category in skillCategories"
+            :key="category.title"
+            class="border-3 border-gray-300 rounded-lg px-4 md:px-15 py-6 shadow-sm bg-white"
+          >
+            <h3 class="text-lg md:text-xl text-gray-800 mb-4 text-center">
+              {{ category.title }}
+            </h3>
+            <ul class="space-y-3 md:space-y-4">
+              <li
+                v-for="skill in category.skills"
+                :key="skill.name"
+                class="flex flex-wrap justify-between items-center gap-x-3 gap-y-1"
+              >
+                <span class="text-gray-700">{{ skill.name }}</span>
+                <span
+                  :class="['ml-auto', skillBadgeClass(skill.level)]"
+                  :style="skillLevels[skill.level].style"
+                  >{{ skillLevels[skill.level].label }}</span
+                >
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -969,6 +670,91 @@ const works = [
     images: ["/images/team.png"],
   },
 ];
+
+// スキルの分類（表示順＝優先順）。分類を追加・変更する場合はここを編集する
+const skillLevels = {
+  work: {
+    label: "実務での使用経験あり",
+    class: "text-gray-900",
+    style: {
+      backgroundColor: "rgb(121, 198, 182)",
+      borderColor: "rgb(121, 198, 182)",
+    },
+  },
+  personal: {
+    label: "個人開発での使用経験あり",
+    class: "bg-white",
+    style: { borderColor: "rgb(121, 198, 182)", color: "rgb(38, 110, 95)" },
+  },
+  learning: {
+    label: "学習中",
+    class: "bg-gray-100 text-gray-600 border-gray-300 border-dashed",
+    style: {},
+  },
+};
+
+// スキル一覧。level には skillLevels のキー（work / personal / learning）を指定する
+const skillCategories = [
+  {
+    title: "フロントエンド",
+    skills: [
+      { name: "HTML / CSS", level: "work" },
+      { name: "Tailwind CSS", level: "work" },
+      { name: "JavaScript", level: "work" },
+      { name: "TypeScript", level: "work" },
+      { name: "Vue.js", level: "work" },
+      { name: "Nuxt.js", level: "work" },
+      { name: "Vuetify", level: "work" },
+      { name: "React", level: "work" },
+    ],
+  },
+  {
+    title: "バックエンド",
+    skills: [
+      { name: "PHP", level: "work" },
+      { name: "Laravel", level: "work" },
+      { name: "Firebase", level: "personal" },
+      { name: "Google Apps Script (GAS)", level: "personal" },
+    ],
+  },
+  {
+    title: "インフラ・データベース",
+    skills: [
+      { name: "Docker", level: "work" },
+      { name: "AWS（EC2/S3/RDSなど）", level: "personal" },
+      { name: "MySQL", level: "work" },
+    ],
+  },
+  {
+    title: "開発ツール",
+    skills: [
+      { name: "Git / GitHub", level: "work" },
+      { name: "Bitbucket", level: "work" },
+    ],
+  },
+  {
+    title: "AI開発支援ツール",
+    skills: [
+      { name: "Claude Code", level: "work" },
+      { name: "Codex", level: "work" },
+      { name: "Cursor", level: "personal" },
+    ],
+  },
+  {
+    title: "QA・品質管理",
+    skills: [
+      { name: "手動テスト・動作検証", level: "work" },
+      { name: "不具合調査・報告", level: "work" },
+      { name: "TestFlight", level: "work" },
+    ],
+  },
+];
+
+function skillBadgeClass(level) {
+  return `text-xs md:text-sm px-3 py-1 rounded-full font-medium whitespace-nowrap border ${
+    skillLevels[level]?.class || ""
+  }`;
+}
 
 const modalOpen = ref(false);
 const modalIndex = ref(0);
