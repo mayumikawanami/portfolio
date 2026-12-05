@@ -861,6 +861,32 @@ const works = [
   },
   {
     type: "チーム開発",
+    title: "教育系SaaS管理画面",
+    mainImg: ["/images/team.png"],
+    detail:
+      "学習塾やスクール向けの教育系SaaSのチーム開発に参加し、Nuxt.jsとLaravelを用いた管理画面の機能追加・改修を担当しました。\n\n" +
+      "主にカレンダー機能の実装・改修、請求書PDF出力機能の実装、CSV出力機能の改修、APIの追加・改修などを行いました。\n\n" +
+      "旧管理画面から新管理画面への機能移行にも携わり、契約管理や請求管理などの機能を実装しました。\n\n" +
+      "Dockerで構築された開発環境でGit・Bitbucketを用いてチーム連携し、既存機能への影響や保守性を意識しながら、不具合調査、動作確認、コードレビュー対応などに取り組みました。",
+    tags: [
+      "PHP",
+      "Laravel",
+      "Vue.js",
+      "Nuxt.js",
+      "TypeScript",
+      "Vuetify",
+      "Docker",
+      "Git",
+      "Bitbucket",
+    ],
+    techs:
+      "PHP, Laravel, Vue.js, Nuxt.js, TypeScript, Vuetify, Docker, Git, Bitbucket",
+    demo: "",
+    github: "",
+    images: ["/images/team.png"],
+  },
+  {
+    type: "チーム開発",
     title: "Instagramチャットボットツール",
     mainImg: ["/images/team.png"],
     detail:
