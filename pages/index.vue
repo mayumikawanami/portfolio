@@ -503,6 +503,105 @@ const baseURL = config.public.app.baseURL;
 
 const works = [
   {
+    type: "チーム開発",
+    title: "教育系SaaSのWebシステム・スマートフォンアプリ開発",
+    mainImg: ["/images/team.png"],
+    detail:
+      "学習塾向けの教育系SaaSのチーム開発に参加し、Nuxt.jsとLaravelを用いた既存機能の改修、新規機能の開発、旧管理画面から新管理画面への機能移行を担当しました。\n\n" +
+      "管理者向けWebシステムでは、契約・請求管理、CSV出力・請求書PDF出力、面談・イベント予約・座席管理、成績管理、指導報告書、アプリバージョン管理など、幅広い機能の開発・改修に携わりました。\n\n" +
+      "また、生徒・保護者・講師向けスマートフォンアプリの改修にも携わり、通知設定や未読管理、画面表示の改善などを行いました。\n\n" +
+      "フロントエンド・バックエンドの両面から開発に取り組み、REST APIの実装・改修、データベース操作やデータ取得処理の改善、検索・絞り込み処理の改善、UI/UXの改善、不具合修正などを行いました。\n\n" +
+      "Dockerで構築された開発環境でGit・Bitbucketを用いてチーム開発を行いました。また、生成AIを活用しながら、既存コードの調査、実装方針の検討、機能開発・改修、コードレビューなどを行いました。既存機能への影響や保守性を意識しながら、コード分析、影響範囲の確認、動作検証などにも取り組みました。",
+    tags: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "Vue.js",
+      "Nuxt.js",
+      "Vuetify",
+      "Vuex",
+      "vee-validate",
+      "PHP",
+      "Laravel",
+      "PostgreSQL",
+      "Docker",
+      "Git",
+      "Bitbucket",
+    ],
+    techs:
+      "HTML, CSS, JavaScript, TypeScript, Vue.js, Nuxt.js, Vuetify, Vuex, vee-validate, PHP, Laravel, PostgreSQL, Docker, Git, Bitbucket",
+    demo: "",
+    github: "",
+    images: ["/images/team.png"],
+  },
+  {
+    type: "チーム開発",
+    title: "AIサービス・Webアプリケーションの開発・QA",
+    mainImg: ["/images/team.png"],
+    detail:
+      "生成AIを活用した複数のWebアプリケーションおよびスマートフォンアプリの開発プロジェクトに参加し、既存機能の改修、仕様調査、不具合修正、QA業務などを担当しています。\n\n" +
+      "主にAI帳票自動入力サービス、LLMによる商標調査を組み込んだオンライン商標登録サービス、スマートフォンアプリなどのプロジェクトに携わっています。\n\n" +
+      "既存システムの仕様調査やコード分析、不具合の原因調査・修正、帳票へのデータ自動入力機能の調査・動作検証、顧客からの問い合わせに関する仕様調査・回答案の作成などを行っています。\n\n" +
+      "また、仕様やユースケースに沿った動作検証、テストデータを用いた機能検証、不具合の再現確認・報告、修正後の再検証を行い、Claude CodeやCodexなどのAI開発支援ツールも活用しながら、サービスの品質向上に取り組んでいます。",
+    tags: [
+      "Git",
+      "GitHub",
+      "Claude Code",
+      "Codex",
+      "iOS",
+      "TestFlight",
+      "QA",
+      "手動テスト",
+    ],
+    techsLabel: "使用技術・ツールなど",
+    techs: "Git, GitHub, Claude Code, Codex, iOS, TestFlight, QA, 手動テスト",
+    projectTechs:
+      "React, Next.js, TypeScript, Supabase, Prisma, Stripe, Resend, LLM（Claude、OpenAI）",
+    demo: "",
+    github: "",
+    images: ["/images/team.png"],
+  },
+  {
+    type: "チーム開発",
+    title: "Instagramチャットボットツール",
+    mainImg: ["/images/team.png"],
+    detail:
+      "Nuxt 3（TypeScript）とLaravelを用いたチーム開発に参加し、既存システムに対する機能追加・UIの改善を担当しました。\n\n" +
+      "主にInstagram連携のキャンペーン管理機能の改修、ダッシュボードのUI制作、バリデーションや表示ロジックの整理などを行いました。\n\n" +
+      "Figmaで共有されたデザインをもとにUIを実装し、APIとの接続・非同期処理の調整も担当。チーム内ではGitでのブランチ管理や他メンバーのコード確認を通じて、実務に近い開発フローを学びました。",
+    tags: [
+      "Nuxt.js",
+      "PHP",
+      "Laravel",
+      "Tailwind CSS",
+      "TypeScript",
+      "DynamoDB",
+      "Docker",
+      "GitHub",
+    ],
+    techs:
+      "Nuxt.js, Laravel, PHP,Tailwind CSS, TypeScript, DynamoDB, Docker, GitHub",
+    demo: "",
+    github: "",
+    images: ["/images/team.png"],
+  },
+  {
+    type: "チーム開発",
+    title: "マーケティング管理システム",
+    mainImg: ["/images/team.png"],
+    detail:
+      "不動産会社向けのマーケティング管理システムのチーム開発に参加し、Laravelを用いたバックエンド開発を担当しました。\n\n" +
+      "主に新しいデータ項目の追加、画面へのデータ出力処理、データベース設計の見直し、バリデーションの実装などを行いました。\n\n" +
+      "フィルター条件の追加や絞り込み条件の改修も担当し、実務で求められる保守性と実用性を意識したコーディングに取り組みました。\n\n" +
+      "Dockerで構築された開発環境でGitを用いてチーム連携し、他メンバーのコードやレビュー内容を参考にしながら開発を進めました。",
+    tags: ["PHP", "Laravel", "MySQL", "Docker", "GitHub", "Mac環境"],
+    techs: "PHP,Laravel, MySQL, Docker, GitHub",
+    demo: "",
+    github: "",
+    images: ["/images/team.png"],
+  },
+  {
     type: "個人開発",
     title: "ポートフォリオサイト",
     mainImg: ["/images/portfolio1.png"],
@@ -576,98 +675,6 @@ const works = [
       "/images/attendance4.png",
       "/images/attendance5.png",
     ],
-  },
-  {
-    type: "チーム開発",
-    title: "教育系SaaS管理画面",
-    mainImg: ["/images/team.png"],
-    detail:
-      "学習塾やスクール向けの教育系SaaSのチーム開発に参加し、Nuxt.jsとLaravelを用いた管理画面の機能追加・改修を担当しました。\n\n" +
-      "主にカレンダー機能の実装・改修、請求書PDF出力機能の実装、CSV出力機能の改修、APIの追加・改修などを行いました。\n\n" +
-      "旧管理画面から新管理画面への機能移行にも携わり、契約管理や請求管理などの機能を実装しました。\n\n" +
-      "Dockerで構築された開発環境でGit・Bitbucketを用いてチーム連携し、既存機能への影響や保守性を意識しながら、不具合調査、動作確認、コードレビュー対応などに取り組みました。",
-    tags: [
-      "PHP",
-      "Laravel",
-      "Vue.js",
-      "Nuxt.js",
-      "TypeScript",
-      "Vuetify",
-      "Docker",
-      "Git",
-      "Bitbucket",
-    ],
-    techs:
-      "PHP, Laravel, Vue.js, Nuxt.js, TypeScript, Vuetify, Docker, Git, Bitbucket",
-    demo: "",
-    github: "",
-    images: ["/images/team.png"],
-  },
-  {
-    type: "チーム開発",
-    title: "AIサービス・Webアプリケーションの開発・QA",
-    mainImg: ["/images/team.png"],
-    detail:
-      "生成AIを活用した複数のWebアプリケーションおよびスマートフォンアプリの開発プロジェクトに参加し、既存機能の改修、仕様調査、不具合修正、QA業務などを担当しています。\n\n" +
-      "主にAI帳票自動入力サービス、LLMによる商標調査を組み込んだオンライン商標登録サービス、スマートフォンアプリなどのプロジェクトに携わっています。\n\n" +
-      "既存システムの仕様調査やコード分析、不具合の原因調査・修正、帳票へのデータ自動入力機能の調査・動作検証、顧客からの問い合わせに関する仕様調査・回答案の作成などを行っています。\n\n" +
-      "また、仕様やユースケースに沿った動作検証、テストデータを用いた機能検証、不具合の再現確認・報告、修正後の再検証を行い、Claude CodeやCodexなどのAI開発支援ツールも活用しながら、サービスの品質向上に取り組んでいます。",
-    tags: [
-      "Git",
-      "GitHub",
-      "Claude Code",
-      "Codex",
-      "iOS",
-      "TestFlight",
-      "QA",
-      "手動テスト",
-    ],
-    techsLabel: "使用技術・ツールなど",
-    techs: "Git, GitHub, Claude Code, Codex, iOS, TestFlight, QA, 手動テスト",
-    projectTechs:
-      "React, Next.js, TypeScript, Supabase, Prisma, Stripe, Resend, LLM（Claude、OpenAI）",
-    demo: "",
-    github: "",
-    images: ["/images/team.png"],
-  },
-  {
-    type: "チーム開発",
-    title: "Instagramチャットボットツール",
-    mainImg: ["/images/team.png"],
-    detail:
-      "Nuxt 3（TypeScript）とLaravelを用いたチーム開発に参加し、既存システムに対する機能追加・UIの改善を担当しました。\n\n" +
-      "主にInstagram連携のキャンペーン管理機能の改修、ダッシュボードのUI制作、バリデーションや表示ロジックの整理などを行いました。\n\n" +
-      "Figmaで共有されたデザインをもとにUIを実装し、APIとの接続・非同期処理の調整も担当。チーム内ではGitでのブランチ管理や他メンバーのコード確認を通じて、実務に近い開発フローを学びました。",
-    tags: [
-      "Nuxt.js",
-      "PHP",
-      "Laravel",
-      "Tailwind CSS",
-      "TypeScript",
-      "DynamoDB",
-      "Docker",
-      "GitHub",
-    ],
-    techs:
-      "Nuxt.js, Laravel, PHP,Tailwind CSS, TypeScript, DynamoDB, Docker, GitHub",
-    demo: "",
-    github: "",
-    images: ["/images/team.png"],
-  },
-  {
-    type: "チーム開発",
-    title: "マーケティング管理システム",
-    mainImg: ["/images/team.png"],
-    detail:
-      "不動産会社向けのマーケティング管理システムのチーム開発に参加し、Laravelを用いたバックエンド開発を担当しました。\n\n" +
-      "主に新しいデータ項目の追加、画面へのデータ出力処理、データベース設計の見直し、バリデーションの実装などを行いました。\n\n" +
-      "フィルター条件の追加や絞り込み条件の改修も担当し、実務で求められる保守性と実用性を意識したコーディングに取り組みました。\n\n" +
-      "Dockerで構築された開発環境でGitを用いてチーム連携し、他メンバーのコードやレビュー内容を参考にしながら開発を進めました。",
-    tags: ["PHP", "Laravel", "MySQL", "Docker", "GitHub", "Mac環境"],
-    techs: "PHP,Laravel, MySQL, Docker, GitHub",
-    demo: "",
-    github: "",
-    images: ["/images/team.png"],
   },
 ];
 
